@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/likedMoviesFragment"
+        android:title="Любимые"
+        android:icon="@drawable/ic_heart_filled" />
+    <item
+        android:id="@+id/rouletteListFragment"
+        android:title="Выбранные"
+        android:icon="@android:drawable/ic_menu_edit" />
+    <item
+        android:id="@+id/rouletteFragment"
+        android:title="Рулетка"
+        android:icon="@android:drawable/ic_dialog_dialer" />
+    <item
+        android:id="@+id/moviesListFragment"
+        android:title="Фильмы"
+        android:icon="@android:drawable/ic_menu_sort_by_size" />
+</menu>

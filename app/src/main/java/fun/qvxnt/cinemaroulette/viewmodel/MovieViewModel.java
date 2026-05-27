@@ -129,6 +129,7 @@ public class MovieViewModel extends ViewModel {
         currentMinYear = null;
         currentMaxYear = null;
         currentPage = 1;
+        currentOrder = null;
         isLastPage = false;
     }
 
